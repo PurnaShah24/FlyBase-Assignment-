@@ -1,0 +1,68 @@
+frame_id,timestamp,location,object_id,object_type,object_description,activity,confidence_score,is_restricted_area
+FRM-0001,2026-12-13 00:04:15,Main Gate,PER-UNK-007,Person,Person in dark hoodie and jeans carrying dark backpack,Approaching main gate perimeter on foot,0.86,False
+FRM-0002,2026-12-13 00:07:30,Main Gate,PER-UNK-007,Person,Person in dark hoodie and jeans carrying dark backpack,Loitering near main gate entrance,0.89,False
+FRM-0003,2026-12-13 00:10:45,Main Gate,PER-UNK-007,Person,Person in dark hoodie and jeans carrying dark backpack,Loitering and pacing along main gate fence,0.91,False
+FRM-0004,2026-12-13 00:14:20,Main Gate,PER-UNK-007,Person,Person in dark hoodie and jeans carrying dark backpack,Standing stationary near main gate keypad,0.90,False
+FRM-0005,2026-12-13 00:16:05,Main Gate,PER-UNK-007,Person,Person in dark hoodie and jeans carrying dark backpack,Walking away south along access road,0.88,False
+FRM-0006,2026-12-13 00:18:30,Main Gate,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Inspecting main gate lock and perimeter,0.95,False
+FRM-0007,2026-12-13 02:08:40,Perimeter Fence North,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Routine foot patrol along north fence,0.93,False
+FRM-0008,2026-12-13 02:13:15,Service Road East,VEH-SEC-002,SUV,White security patrol SUV with amber lightbar,Routine vehicle patrol along east service road,0.96,False
+FRM-0009,2026-12-13 02:17:50,Warehouse Yard,VEH-SEC-002,SUV,White security patrol SUV with amber lightbar,Driving past warehouse south apron,0.95,False
+FRM-0010,2026-12-13 03:12:20,Service Road East,VEH-CAR-009,Car,Dark grey sedan with headlights off,Driving slowly along east perimeter road,0.85,False
+FRM-0011,2026-12-13 03:15:40,Service Road East,VEH-CAR-009,Car,Dark grey sedan with headlights off,Stopped unusually on shoulder near northeast fence,0.92,False
+FRM-0012,2026-12-13 03:20:10,Service Road East,VEH-CAR-009,Car,Dark grey sedan with headlights off,Remaining stationary in non-parking zone,0.93,False
+FRM-0013,2026-12-13 03:22:30,Main Gate,VEH-CAR-009,Car,Dark grey sedan with headlights off,Exiting main gate at elevated speed,0.88,False
+FRM-0014,2026-12-13 04:05:40,Warehouse Yard,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Checking warehouse exterior doors,0.94,False
+FRM-0015,2026-12-13 04:10:25,Parking Area,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Patrolling empty parking lot rows,0.94,False
+FRM-0016,2026-12-13 06:15:10,Main Gate,VEH-CAR-002,Car,Silver Toyota Camry sedan,Entering main gate for morning shift,0.96,False
+FRM-0017,2026-12-13 06:17:40,Parking Area,VEH-CAR-002,Car,Silver Toyota Camry sedan,Parking in employee lot bay A4,0.95,False
+FRM-0018,2026-12-13 06:19:15,Parking Area,PER-EMP-001,Person,Employee in blue polo shirt carrying laptop bag,Walking normally from vehicle to office entrance,0.94,False
+FRM-0019,2026-12-13 06:23:00,Main Gate,VEH-SEC-002,SUV,White security patrol SUV with amber lightbar,Morning shift security gate check,0.97,False
+FRM-0020,2026-12-13 07:50:20,Main Gate,VEH-SUV-003,SUV,Black Honda CR-V SUV,Entering main gate,0.96,False
+FRM-0021,2026-12-13 07:53:05,Parking Area,VEH-SUV-003,SUV,Black Honda CR-V SUV,Parking in employee lot bay B2,0.95,False
+FRM-0022,2026-12-13 07:55:10,Parking Area,PER-EMP-002,Person,Employee in grey jacket carrying coffee cup,Walking normally across parking area walkway,0.93,False
+FRM-0023,2026-12-13 07:58:40,Parking Area,PER-EMP-003,Person,Warehouse worker in yellow high-vis vest,Walking from parking area toward warehouse,0.94,False
+FRM-0024,2026-12-13 08:32:10,Main Gate,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Entering main gate,0.97,False
+FRM-0025,2026-12-13 08:35:45,Warehouse Loading Bay,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Backing into loading bay 2,0.96,False
+FRM-0026,2026-12-13 08:40:10,Warehouse Loading Bay,EQP-FRK-001,Forklift,Yellow electric warehouse forklift,Moving stacked pallets toward bay 2,0.95,False
+FRM-0027,2026-12-13 08:48:20,Warehouse Loading Bay,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Unloading cargo pallets at bay 2,0.97,False
+FRM-0028,2026-12-13 08:52:30,Warehouse Loading Bay,PER-WRK-005,Person,Warehouse operator in orange safety vest,Scanning freight manifest near bay 2,0.93,False
+FRM-0029,2026-12-13 08:58:10,Perimeter Fence North,PER-SEC-003,Person,Day-shift security officer in navy uniform,Inspecting north fence gate latch,0.94,False
+FRM-0030,2026-12-13 09:04:15,Main Gate,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Exiting main gate,0.97,False
+FRM-0031,2026-12-13 09:20:00,Drone Dock Pad,PER-TEC-001,Person,Facility technician in white hard hat and vest,Inspecting roof dock pad during drone recharge,0.96,False
+FRM-0032,2026-12-13 10:15:00,Main Gate,VEH-TRK-006,Truck,White Freightliner semi-truck with trailer,Entering main gate,0.98,False
+FRM-0033,2026-12-13 10:20:40,Warehouse Loading Bay,VEH-TRK-006,Truck,White Freightliner semi-truck with trailer,Docking trailer at loading bay 4,0.97,False
+FRM-0034,2026-12-13 10:25:15,Warehouse Loading Bay,EQP-FRK-001,Forklift,Yellow electric warehouse forklift,Loading shrink-wrapped pallets into bay 4,0.95,False
+FRM-0035,2026-12-13 10:34:50,Warehouse Loading Bay,PER-WRK-006,Person,Warehouse worker in blue workwear and gloves,Unloading boxed freight onto dock apron,0.93,False
+FRM-0036,2026-12-13 10:40:10,Parking Area,PER-EMP-004,Person,Employee in black coat walking toward building,Walking normally through visitor parking row,0.92,False
+FRM-0037,2026-12-13 11:02:10,Main Gate,VEH-TRK-006,Truck,White Freightliner semi-truck with trailer,Exiting main gate onto public road,0.98,False
+FRM-0038,2026-12-13 11:18:30,Main Gate,VEH-VAN-004,Van,White Mercedes Sprinter delivery van,Entering main gate,0.96,False
+FRM-0039,2026-12-13 11:22:15,Warehouse Yard,VEH-VAN-004,Van,White Mercedes Sprinter delivery van,Delivering small parcel crates at yard entrance,0.95,False
+FRM-0040,2026-12-13 11:39:50,Main Gate,VEH-VAN-004,Van,White Mercedes Sprinter delivery van,Exiting main gate,0.96,False
+FRM-0041,2026-12-13 11:42:10,Parking Area,PER-EMP-003,Person,Warehouse worker in yellow high-vis vest,Walking normally to vehicle during lunch break,0.94,False
+FRM-0042,2026-12-13 13:05:10,Main Gate,VEH-CAR-005,Car,Red Hyundai Elantra sedan,Entering main gate,0.96,False
+FRM-0043,2026-12-13 13:08:25,Parking Area,VEH-CAR-005,Car,Red Hyundai Elantra sedan,Parking in visitor space C1,0.95,False
+FRM-0044,2026-12-13 13:10:00,Parking Area,PER-EMP-004,Person,Employee in black coat walking toward building,Walking normally across parking area toward lobby,0.93,False
+FRM-0045,2026-12-13 13:15:30,Service Road East,PER-SEC-003,Person,Day-shift security officer in navy uniform,Midday foot patrol along east fence line,0.94,False
+FRM-0046,2026-12-13 14:12:05,Main Gate,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Entering main gate for second daily pickup,0.98,False
+FRM-0047,2026-12-13 14:16:30,Warehouse Loading Bay,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Positioning at loading bay 1,0.97,False
+FRM-0048,2026-12-13 14:22:40,Warehouse Loading Bay,EQP-FRK-001,Forklift,Yellow electric warehouse forklift,Transferring outbound crates onto blue truck,0.95,False
+FRM-0049,2026-12-13 14:28:15,Warehouse Loading Bay,PER-WRK-005,Person,Warehouse operator in orange safety vest,Securing cargo straps at bay 1,0.94,False
+FRM-0050,2026-12-13 14:33:50,Main Gate,VEH-TRK-001,Truck,Blue Ford F-650 box truck,Exiting main gate,0.97,False
+FRM-0051,2026-12-13 15:12:15,Perimeter Fence North,PER-SEC-003,Person,Day-shift security officer in navy uniform,Checking perimeter sensor boxes near north gate,0.95,False
+FRM-0052,2026-12-13 15:18:40,Warehouse Yard,VEH-SEC-002,SUV,White security patrol SUV with amber lightbar,Afternoon vehicle patrol through warehouse yard,0.96,False
+FRM-0053,2026-12-13 16:10:15,Warehouse Loading Bay,PER-WRK-005,Person,Warehouse operator in orange safety vest,Closing loading bay roll-up doors,0.94,False
+FRM-0054,2026-12-13 16:50:05,Parking Area,PER-EMP-001,Person,Employee in blue polo shirt carrying laptop bag,Walking normally to parked sedan after shift,0.94,False
+FRM-0055,2026-12-13 16:52:10,Main Gate,VEH-CAR-002,Car,Silver Toyota Camry sedan,Exiting main gate,0.96,False
+FRM-0056,2026-12-13 17:12:15,Parking Area,PER-EMP-002,Person,Employee in grey jacket carrying coffee cup,Walking normally across parking lot toward SUV,0.92,False
+FRM-0057,2026-12-13 17:14:40,Main Gate,VEH-SUV-003,SUV,Black Honda CR-V SUV,Exiting main gate,0.96,False
+FRM-0058,2026-12-13 18:10:00,Drone Dock Pad,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Evening shift handover inspection near dock pad,0.95,False
+FRM-0059,2026-12-13 19:35:40,Parking Area,PER-EMP-004,Person,Employee in black coat walking toward building,Walking normally to red sedan in visitor row,0.91,False
+FRM-0060,2026-12-13 19:38:15,Main Gate,VEH-CAR-005,Car,Red Hyundai Elantra sedan,Exiting main gate,0.95,False
+FRM-0061,2026-12-13 20:05:20,Parking Area,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Evening foot patrol checking parked service vehicles,0.94,False
+FRM-0062,2026-12-13 22:24:10,Restricted Server Annex,PER-UNK-008,Person,Person in dark jacket without high-visibility vest,Climbing perimeter gate into restricted zone,0.88,True
+FRM-0063,2026-12-13 22:26:35,Restricted Server Annex,PER-UNK-008,Person,Person in dark jacket without high-visibility vest,Walking beside restricted server annex doors,0.91,True
+FRM-0064,2026-12-13 22:29:15,Restricted Server Annex,PER-UNK-008,Person,Person in dark jacket without high-visibility vest,Exiting restricted zone toward east service road,0.89,True
+FRM-0065,2026-12-13 22:32:10,Restricted Server Annex,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Responding to restricted zone intrusion alert,0.95,True
+FRM-0066,2026-12-13 23:45:10,Parking Area,VEH-SEC-002,SUV,White security patrol SUV with amber lightbar,Late-night vehicle patrol through parking area,0.96,False
+FRM-0067,2026-12-13 23:51:30,Perimeter Fence North,PER-SEC-001,Person,Security officer in reflective vest carrying flashlight,Final midnight check of north perimeter fence,0.94,False
